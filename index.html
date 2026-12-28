@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sono Reset — Pare de acordar cansado em 7 dias</title>
+<meta name="claude:search" content="Página de vendas do protocolo 'Sono Reset': um método de 7 dias para parar de acordar cansado e melhorar a qualidade do sono. Mostra a promessa, a dor de dormir mal, os benefícios e quatro ofertas pagas separadas (acesso ao e-book, planner interativo + PDF, grupo fechado no WhatsApp, mini-curso em vídeo) mais um combo, com preços e botões de compra. É uma landing page de infoproduto para Kiwify e Cakto, estilo noturno azul-marinho com detalhes em ciano e lavanda.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --night:#0b0d2b; --night-2:#141746; --indigo:#4338ca; --indigo-2:#6366f1;
+    --cyan:#7dd3fc; --lav:#c4b5fd; --mint:#5eead4;
+    --paper:#f5f6fb; --paper-2:#eceef7; --ink:#15173a; --ink-soft:#4a4d75;
+    --line:rgba(125,211,252,.18); --radius:20px; --max:1100px;
+    --grad:linear-gradient(90deg,var(--cyan),var(--lav));
+    --shadow:0 20px 60px rgba(8,10,40,.35);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,sans-serif;background:var(--night);color:#e8e9ff;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3,.disp{font-family:'Space Grotesk',sans-serif;line-height:1.08;letter-spacing:-.02em}
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 22px}
+  .grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  a{color:inherit}
+  .eyebrow{font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--cyan);display:inline-block}
+
+  /* ---------- buttons ---------- */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:1.02rem;padding:17px 30px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;transition:transform .15s ease,box-shadow .2s ease;text-align:center;line-height:1.2}
+  .btn-primary{background:var(--grad);color:#0b0d2b;box-shadow:0 12px 30px rgba(125,211,252,.28)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 18px 40px rgba(125,211,252,.4)}
+  .btn-wa{background:#25D366;color:#06351c}
+  .btn-wa:hover{transform:translateY(-2px)}
+  .btn-ghost{background:transparent;border:1.5px solid var(--line);color:#e8e9ff}
+  .btn-ink{background:var(--ink);color:#fff}
+  .btn-ink:hover{transform:translateY(-2px)}
+  .btn-block{display:flex;width:100%}
+  .ph{display:inline-block;font-family:'Inter';font-size:.72rem;letter-spacing:.04em;color:#f0abfc;background:rgba(240,171,252,.12);border:1px dashed rgba(240,171,252,.5);border-radius:8px;padding:3px 9px;margin-top:10px}
+  .ph.dark{color:#a21caf;background:rgba(168,28,175,.08);border-color:rgba(168,28,175,.45)}
+
+  /* ---------- hero ---------- */
+  header.hero{position:relative;padding:64px 0 72px;background:
+     radial-gradient(900px 500px at 78% -5%, rgba(99,102,241,.55), transparent 60%),
+     radial-gradient(700px 500px at 10% 20%, rgba(67,56,202,.35), transparent 55%),
+     linear-gradient(180deg,#0b0d2b 0%, #12153f 100%);overflow:hidden}
+  .moon{position:absolute;top:40px;right:-40px;width:230px;height:230px;border-radius:50%;
+     background:radial-gradient(circle at 35% 30%, #fdfdff, #c7cbf5 70%, #aab0ee);
+     box-shadow:0 0 90px rgba(199,203,245,.45);opacity:.9}
+  .moon::before,.moon::after{content:"";position:absolute;border-radius:50%;background:rgba(150,156,220,.35)}
+  .moon::before{width:34px;height:34px;top:60px;left:55px}
+  .moon::after{width:20px;height:20px;top:120px;left:120px;box-shadow:40px -70px 0 -4px rgba(150,156,220,.3)}
+  .stars{position:absolute;inset:0;background-image:
+     radial-gradient(1.5px 1.5px at 20% 30%,#fff,transparent),
+     radial-gradient(1.5px 1.5px at 60% 15%,#fff,transparent),
+     radial-gradient(1px 1px at 35% 60%,#dfe,transparent),
+     radial-gradient(1.5px 1.5px at 85% 45%,#fff,transparent),
+     radial-gradient(1px 1px at 12% 75%,#fff,transparent);opacity:.5}
+  .hero-inner{position:relative;z-index:2;max-width:720px}
+  .hero h1{font-size:clamp(2.5rem,7vw,4.4rem);font-weight:700;margin:18px 0 0}
+  .hero .sub{font-size:clamp(1.05rem,2.5vw,1.3rem);color:#c3c6f0;margin:20px 0 10px;max-width:560px}
+  .pill{display:inline-flex;align-items:center;gap:.5rem;background:rgba(99,102,241,.18);border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:.9rem;color:#dfe0ff;margin-top:14px}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+  .trust{display:flex;flex-wrap:wrap;gap:18px 26px;margin-top:28px;font-size:.86rem;color:#aeb2e6}
+  .trust span{display:inline-flex;align-items:center;gap:.5rem}
+  .wave{display:block;width:100%;height:60px;margin-top:40px}
+
+  /* ---------- sections ---------- */
+  section{padding:70px 0}
+  .light{background:var(--paper);color:var(--ink)}
+  .light .eyebrow{color:var(--indigo)}
+  .light h2{color:var(--ink)}
+  .sec-head{max-width:640px;margin-bottom:42px}
+  .sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+  h2{font-size:clamp(1.9rem,4.5vw,2.8rem);font-weight:700}
+  .lead{font-size:1.12rem;margin-top:16px;color:var(--ink-soft)}
+  .dark-lead{color:#c3c6f0}
+
+  /* pain cards */
+  .grid{display:grid;gap:18px}
+  .cols-3{grid-template-columns:repeat(3,1fr)}
+  .cols-2{grid-template-columns:repeat(2,1fr)}
+  .pain-card{background:#fff;border:1px solid var(--paper-2);border-radius:var(--radius);padding:26px}
+  .pain-card .ic{width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,#eef0fb,#dfe3fb);display:grid;place-items:center;font-size:1.4rem;margin-bottom:14px}
+  .pain-card h3{font-size:1.12rem;color:var(--ink)}
+  .pain-card p{margin-top:8px;color:var(--ink-soft);font-size:.96rem}
+
+  /* benefits */
+  .benefits{list-style:none;display:grid;gap:14px;grid-template-columns:repeat(2,1fr)}
+  .benefits li{display:flex;gap:12px;align-items:flex-start;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .benefits .ck{flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:var(--grad);color:#0b0d2b;display:grid;place-items:center;font-weight:700;font-size:.85rem;margin-top:1px}
+  .benefits b{color:#fff;font-weight:600}
+  .benefits small{color:#b9bcee;display:block;font-size:.88rem}
+
+  /* ---------- offer / packages ---------- */
+  .offers{display:grid;gap:18px;grid-template-columns:repeat(4,1fr);align-items:start}
+  .pack{background:#fff;border:1px solid var(--paper-2);border-radius:var(--radius);padding:28px 26px;display:flex;flex-direction:column;box-shadow:0 10px 30px rgba(20,23,70,.06);position:relative}
+  .pack .tag{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--indigo)}
+  .pack h3{font-size:1.4rem;color:var(--ink);margin:8px 0 4px}
+  .pack .blurb{color:var(--ink-soft);font-size:.95rem;min-height:42px}
+  .price{display:flex;align-items:baseline;gap:8px;margin:18px 0 4px}
+  .price .cur{font-size:1rem;color:var(--ink-soft);font-weight:600}
+  .price .val{font-family:'Space Grotesk';font-size:2.3rem;font-weight:700;color:var(--ink)}
+  .price .old{font-size:1rem;color:#9aa;text-decoration:line-through}
+  .feat{list-style:none;margin:16px 0 22px;display:grid;gap:10px}
+  .feat li{display:flex;gap:10px;font-size:.94rem;color:#2c2e55}
+  .feat li::before{content:"✓";color:#0ea5a0;font-weight:700}
+  .pack .btn{margin-top:auto}
+  .pack.feature{border:2px solid var(--indigo-2);box-shadow:0 20px 45px rgba(99,102,241,.22)}
+  .ribbon{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--grad);color:#0b0d2b;font-family:'Space Grotesk';font-weight:700;font-size:.74rem;letter-spacing:.08em;padding:6px 16px;border-radius:999px;white-space:nowrap}
+
+  /* combo */
+  .combo{margin-top:26px;background:linear-gradient(120deg,#141746,#1f2366);border:1px solid var(--line);border-radius:var(--radius);padding:34px;display:grid;grid-template-columns:1.3fr .9fr;gap:28px;align-items:center}
+  .combo h3{font-size:1.7rem}
+  .combo .price .val,.combo .price .cur{color:#fff}
+  .combo .price .old{color:#9fa3d8}
+  .combo ul{list-style:none;margin:14px 0;display:grid;gap:8px}
+  .combo ul li{display:flex;gap:10px;font-size:.96rem;color:#d7d9ff}
+  .combo ul li::before{content:"★";color:var(--cyan)}
+
+  /* planner demo */
+  .planner{background:#fff;border:1px solid var(--paper-2);border-radius:var(--radius);padding:8px;overflow:hidden}
+  .planner-top{background:linear-gradient(120deg,#12153f,#2a2e7a);color:#fff;border-radius:14px;padding:22px 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+  .planner-top h3{color:#fff;font-size:1.3rem}
+  .planner-top p{color:#c3c6f0;font-size:.9rem;margin-top:2px}
+  .progress{flex:0 0 auto;text-align:right}
+  .bar{width:150px;height:9px;background:rgba(255,255,255,.18);border-radius:99px;overflow:hidden;margin-top:6px}
+  .bar>i{display:block;height:100%;width:0;background:var(--grad);transition:width .3s ease}
+  .days{padding:18px 8px 8px}
+  .day{border:1px solid var(--paper-2);border-radius:14px;margin-bottom:12px;overflow:hidden}
+  .day summary{list-style:none;cursor:pointer;padding:16px 18px;display:flex;align-items:center;gap:14px;background:#fbfbfe}
+  .day summary::-webkit-details-marker{display:none}
+  .day .num{flex:0 0 auto;width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,#eef0fb,#dfe3fb);color:var(--indigo);font-family:'Space Grotesk';font-weight:700;display:grid;place-items:center}
+  .day .dtitle{font-weight:600;color:var(--ink)}
+  .day .dsub{font-size:.85rem;color:var(--ink-soft)}
+  .day .chev{margin-left:auto;color:#9aa;transition:transform .2s}
+  .day[open] .chev{transform:rotate(180deg)}
+  .tasks{padding:4px 18px 18px;display:grid;gap:4px}
+  .task{display:flex;gap:12px;align-items:flex-start;padding:9px 6px;border-radius:9px;cursor:pointer}
+  .task:hover{background:#f5f6fb}
+  .task input{appearance:none;flex:0 0 auto;width:22px;height:22px;border:2px solid #c7cbe8;border-radius:7px;margin-top:2px;cursor:pointer;position:relative;transition:.15s}
+  .task input:checked{background:var(--indigo-2);border-color:var(--indigo-2)}
+  .task input:checked::after{content:"✓";position:absolute;inset:0;color:#fff;font-size:.8rem;display:grid;place-items:center}
+  .task label{color:#2c2e55;font-size:.95rem;cursor:pointer}
+  .task input:checked + label{color:#9aa;text-decoration:line-through}
+  .planner-actions{padding:6px 10px 14px;display:flex;gap:12px;flex-wrap:wrap}
+  .mini-note{font-size:.82rem;color:var(--ink-soft);padding:0 12px 10px}
+
+  /* course */
+  .lessons{display:grid;gap:16px}
+  .lesson{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+  .lesson h4{font-family:'Space Grotesk';font-size:1.1rem;color:#fff;display:flex;align-items:center;gap:10px}
+  .lesson .ln{flex:0 0 auto;width:30px;height:30px;border-radius:8px;background:var(--grad);color:#0b0d2b;display:grid;place-items:center;font-weight:700;font-size:.9rem}
+  .lesson p{color:#c3c6f0;font-size:.94rem;margin:10px 0}
+  .videoslot{margin-top:12px;border:1px dashed rgba(125,211,252,.4);border-radius:12px;padding:16px;background:rgba(125,211,252,.05);display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+  .videoslot .vtxt{font-size:.86rem;color:#bfe3f7}
+  .routine{margin-top:14px;background:rgba(0,0,0,.18);border-radius:12px;padding:16px 18px}
+  .routine b{color:#fff}
+  .routine ol{margin:10px 0 0 18px;color:#cdd0f5;font-size:.93rem;display:grid;gap:7px}
+
+  /* proof */
+  .quotes{display:grid;gap:18px;grid-template-columns:repeat(3,1fr)}
+  .quote{background:#fff;border:1px solid var(--paper-2);border-radius:16px;padding:22px}
+  .quote{position:relative}
+  .ex-badge{position:absolute;top:14px;right:14px;font-size:.64rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:#a21caf;background:rgba(168,28,175,.1);border:1px solid rgba(168,28,175,.3);border-radius:6px;padding:3px 8px}
+  .quote .stars-row{color:#f5b301;font-size:1rem}
+  .quote p{color:var(--ink);font-size:.96rem;margin:10px 0}
+  .quote .who{font-size:.86rem;color:var(--ink-soft);font-weight:600}
+
+  /* faq */
+  .faq{max-width:760px;margin:0 auto}
+  .qa{border-bottom:1px solid rgba(255,255,255,.1)}
+  .qa summary{cursor:pointer;list-style:none;padding:20px 4px;font-family:'Space Grotesk';font-weight:600;font-size:1.08rem;display:flex;justify-content:space-between;gap:16px;color:#fff}
+  .qa summary::-webkit-details-marker{display:none}
+  .qa summary::after{content:"+";color:var(--cyan);font-size:1.3rem}
+  .qa[open] summary::after{content:"–"}
+  .qa p{padding:0 4px 20px;color:#c3c6f0}
+
+  /* guarantee */
+  .guarantee{display:grid;grid-template-columns:120px 1fr;gap:24px;align-items:center;background:rgba(94,234,212,.06);border:1px solid rgba(94,234,212,.25);border-radius:var(--radius);padding:30px}
+  .seal{width:120px;height:120px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#5eead4,#14b8a6);display:grid;place-items:center;text-align:center;color:#06281f;font-family:'Space Grotesk';font-weight:700;line-height:1.05;box-shadow:0 10px 30px rgba(94,234,212,.3)}
+  .seal small{display:block;font-size:.6rem;letter-spacing:.1em}
+  .seal b{font-size:1.5rem}
+
+  /* disclaimer */
+  .disclaimer{background:#fff8e6;border-left:4px solid #f5b301;border-radius:12px;padding:20px 22px;color:#5a4a16;font-size:.92rem;max-width:820px;margin:0 auto}
+  .disclaimer b{color:#7a5f10}
+
+  /* footer */
+  footer{background:#070920;padding:46px 0 40px;text-align:center;color:#8f93c8;font-size:.86rem}
+  footer .lg{font-family:'Space Grotesk';font-weight:700;font-size:1.3rem;color:#fff}
+  footer a{color:var(--cyan);text-decoration:none}
+
+  /* sticky bar */
+  .sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(11,13,43,.92);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:14px;transform:translateY(130%);transition:transform .3s ease}
+  .sticky.show{transform:translateY(0)}
+  .sticky .s-txt{font-size:.9rem;color:#dfe0ff}
+  .sticky .s-txt b{font-family:'Space Grotesk';color:#fff}
+  .sticky .btn{padding:13px 22px;font-size:.95rem;white-space:nowrap}
+  body{padding-bottom:0}
+
+  /* responsive */
+  @media(max-width:880px){
+    .cols-3,.quotes{grid-template-columns:1fr}
+    .offers{grid-template-columns:repeat(2,1fr)}
+    .cols-2,.benefits{grid-template-columns:1fr}
+    .combo{grid-template-columns:1fr;text-align:left}
+    .guarantee{grid-template-columns:1fr;text-align:center;justify-items:center}
+    .moon{width:150px;height:150px;top:24px;right:-30px}
+    section{padding:54px 0}
+    .pack.feature{order:-1}
+  }
+  @media(max-width:560px){
+    .sticky .s-txt{display:none}
+    .sticky{justify-content:center}
+    .sticky .btn{width:100%}
+    .offers{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="stars"></div>
+  <div class="moon"></div>
+  <div class="wrap hero-inner">
+    <span class="eyebrow">Protocolo de 7 dias · Edição 2026</span>
+    <h1>Pare de acordar <span class="grad-text">cansado</span> em 7 dias — mesmo dormindo 8 horas.</h1>
+    <p class="sub">O problema quase nunca é <i>quanto</i> você dorme. É a <b>qualidade</b> do sono. O Sono Reset conserta isso com ações de 5 a 30 minutos por noite, sem remédio e sem virar outra pessoa.</p>
+    <span class="pill">🌙 Um plano noite a noite — você começa hoje mesmo</span>
+    <div class="hero-cta">
+      <a href="#oferta" class="btn btn-primary">Quero dormir melhor →</a>
+      <a href="#como" class="btn btn-ghost">Como funciona</a>
+    </div>
+    <div class="trust">
+      <span>✅ Acesso imediato</span>
+      <span>📱 Funciona no celular</span>
+      <span>🔒 Compra segura</span>
+      <span>💳 Kiwify / Cakto</span>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,30 C240,60 480,0 720,25 C960,50 1200,10 1440,35 L1440,60 L0,60 Z" fill="#f5f6fb"></path></svg>
+</header>
+
+<!-- ============ DOR ============ -->
+<section class="light" id="dor">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Se isso te descreve…</span>
+      <h2>Dormir não é o mesmo que descansar.</h2>
+      <p class="lead">Você deita, apaga, acorda oito horas depois — e mesmo assim o corpo parece que levou uma surra. O despertador toca e leva uma hora até você “ligar”. Reconhece?</p>
+    </div>
+    <div class="grid cols-3">
+      <div class="pain-card"><div class="ic">😵‍💫</div><h3>Acorda e demora pra “ligar”</h3><p>Aquele atraso de 1 hora de manhã, café atrás de café, e a sensação de que o dia já começou devendo.</p></div>
+      <div class="pain-card"><div class="ic">🛏️</div><h3>Rola na cama pra pegar no sono</h3><p>A cabeça não desliga às 23h. Você revisa o dia, a conta, a conversa — e o sono some.</p></div>
+      <div class="pain-card"><div class="ic">🌑</div><h3>Acorda no meio da noite</h3><p>Desperta às 3h, olha o teto, e o sono profundo (o que conserta o corpo) nunca chega direito.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VIRADA / COMO ============ -->
+<section id="como">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">A virada</span>
+      <h2>A noite em que você dorme é construída <span class="grad-text">durante o dia</span>.</h2>
+      <p class="lead dark-lead">A luz que você recebe, a hora do último café, a temperatura do quarto, o que sua cabeça faz às 23h — pequenas decisões decidem quanto sono profundo você consegue. O Sono Reset arruma essas decisões, uma por noite, em 7 dias.</p>
+    </div>
+    <ul class="benefits">
+      <li><span class="ck">1</span><div><b>Acordar com a cabeça leve</b><small>Sem aquele atraso de 1 hora pra funcionar.</small></div></li>
+      <li><span class="ck">2</span><div><b>Pegar no sono mais rápido</b><small>Sem rolar na cama olhando o teto.</small></div></li>
+      <li><span class="ck">3</span><div><b>Reduzir os despertares da madrugada</b><small>Mais sono profundo, que é o que repara o corpo.</small></div></li>
+      <li><span class="ck">4</span><div><b>Uma rotina que se mantém sozinha</b><small>Hábitos que ficam depois dos 7 dias, sem esforço.</small></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ OFERTA ============ -->
+<section class="light" id="oferta">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Escolha como quer começar</span>
+      <h2>Monte o seu Sono Reset.</h2>
+      <p class="lead">Comece com o planner e vá adicionando o que faz sentido pra você. Cada parte é vendida separada — você escolhe o combo ou leva tudo com desconto.</p>
+    </div>
+
+    <div class="offers">
+      <!-- Pack 1: E-book (produto principal) -->
+      <div class="pack feature">
+        <span class="ribbon">Comece por aqui</span>
+        <span class="tag">Essencial · o método</span>
+        <h3>Acesso ao E-book Sono Reset</h3>
+        <p class="blurb">O guia completo do protocolo de 7 dias pra parar de acordar cansado.</p>
+        <div class="price"><span class="cur">R$</span><span class="val">24,90</span></div>
+        <ul class="feat">
+          <li>E-book completo (12 páginas)</li>
+          <li>Protocolo de 7 dias explicado</li>
+          <li>Leia no celular, acesso imediato</li>
+          <li>Base de tudo que vem a seguir</li>
+        </ul>
+        <a href="#" class="btn btn-primary btn-block" data-checkout>Quero o e-book</a>
+        <span class="ph dark">Cole aqui o link de checkout (E-book)</span>
+      </div>
+
+      <!-- Pack 2: Planner -->
+      <div class="pack">
+        <span class="tag">Aplicação</span>
+        <h3>Planner + Checklist 7 dias</h3>
+        <p class="blurb">O protocolo em formato de marcar caixinhas — no app e em PDF pra imprimir.</p>
+        <div class="price"><span class="cur">R$</span><span class="val">19,90</span></div>
+        <ul class="feat">
+          <li>Plano dia a dia (7 dias) interativo</li>
+          <li>PDF pra imprimir e colar na parede</li>
+          <li>Barra de progresso que salva no aparelho</li>
+          <li>Acesso imediato após a compra</li>
+        </ul>
+        <a href="#" class="btn btn-ink btn-block" data-checkout>Comprar o Planner</a>
+        <span class="ph dark">Cole aqui o link de checkout (Planner)</span>
+      </div>
+
+      <!-- Pack 3: Grupo -->
+      <div class="pack">
+        <span class="tag">Acompanhamento</span>
+        <h3>Grupo Fechado no WhatsApp</h3>
+        <p class="blurb">Acompanhamento diário + dica do dia pra não largar no meio do caminho.</p>
+        <div class="price"><span class="cur">R$</span><span class="val">14,90</span></div>
+        <ul class="feat">
+          <li>Entrada no grupo fechado</li>
+          <li>Dica do dia todo dia pela manhã</li>
+          <li>Lembretes da rotina noturna</li>
+          <li>Comunidade no mesmo protocolo</li>
+        </ul>
+        <a href="#" class="btn btn-ink btn-block" data-checkout>Entrar no Grupo</a>
+        <span class="ph dark">Cole aqui o link de checkout (Grupo)</span>
+      </div>
+
+      <!-- Pack 4: Mini-curso -->
+      <div class="pack">
+        <span class="tag">Imersão</span>
+        <h3>Mini-curso em Vídeo</h3>
+        <p class="blurb">Aulas curtas + áudios de relaxamento e uma rotina noturna guiada.</p>
+        <div class="price"><span class="cur">R$</span><span class="val">9,90</span></div>
+        <ul class="feat">
+          <li>Aulas curtas e diretas</li>
+          <li>Áudios de relaxamento pra dormir</li>
+          <li>Rotina noturna guiada (passo a passo)</li>
+          <li>Assiste no celular, quando quiser</li>
+        </ul>
+        <a href="#" class="btn btn-ink btn-block" data-checkout>Comprar o Mini-curso</a>
+        <span class="ph dark">Cole aqui o link de checkout (Mini-curso)</span>
+      </div>
+    </div>
+
+    <!-- Combo -->
+    <div class="combo">
+      <div>
+        <span class="eyebrow">Leve tudo</span>
+        <h3 class="grad-text" style="margin-top:6px">Acesso Completo Sono Reset</h3>
+        <ul>
+          <li>E-book Sono Reset (protocolo completo)</li>
+          <li>Planner + Checklist 7 dias (app + PDF)</li>
+          <li>Grupo fechado no WhatsApp + dica diária</li>
+          <li>Mini-curso em vídeo + áudios + rotina guiada</li>
+        </ul>
+        <p style="color:#d7d9ff;font-size:.92rem;margin-top:6px">Tudo junto por um preço fechado, mais barato do que levar separado.</p>
+      </div>
+      <div style="text-align:center">
+        <div style="font-size:.8rem;color:#9fa3d8;letter-spacing:.1em;text-transform:uppercase">De</div>
+        <div class="price" style="justify-content:center;margin:2px 0 0">
+          <span class="old">R$ 69,60</span>
+        </div>
+        <div style="font-size:.8rem;color:var(--cyan);letter-spacing:.1em;text-transform:uppercase;margin-top:8px">Por apenas</div>
+        <div class="price" style="justify-content:center;margin-top:0">
+          <span class="cur">R$</span><span class="val">59,90</span>
+        </div>
+        <a href="#" class="btn btn-primary btn-block" data-checkout style="margin-top:16px">Quero acesso completo →</a>
+        <span class="ph">Cole aqui o link de checkout (Combo)</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PLANNER DEMO ============ -->
+<section id="planner">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Dentro do Planner</span>
+      <h2>Veja como é marcar o seu progresso.</h2>
+      <p class="lead dark-lead">Essa é uma amostra real do planner interativo. Marque algumas caixinhas e veja a barra de progresso andar — é exatamente assim que o cliente usa depois da compra. Também vai no PDF pra imprimir.</p>
+    </div>
+
+    <div class="planner">
+      <div class="planner-top">
+        <div>
+          <h3>Protocolo Sono Reset · 7 dias</h3>
+          <p>Uma ação por noite. Marque o que já fez.</p>
+        </div>
+        <div class="progress">
+          <small id="progText" style="color:#c3c6f0">0 de 0 concluídos</small>
+          <div class="bar"><i id="progBar"></i></div>
+        </div>
+      </div>
+      <div class="days" id="days"><!-- dias inseridos via JS --></div>
+      <p class="mini-note">💡 O progresso fica salvo só no seu aparelho. Esta é uma demonstração aberta — no produto final cada aluno tem o seu.</p>
+      <div class="planner-actions">
+        <button class="btn btn-ink" id="resetBtn" type="button">Limpar marcações</button>
+        <a href="#oferta" class="btn btn-ghost" style="color:#15173a;border-color:#c7cbe8">Quero o planner completo</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GRUPO ============ -->
+<section class="light" id="grupo">
+  <div class="wrap">
+    <div class="grid cols-2" style="align-items:center">
+      <div>
+        <span class="eyebrow">Acompanhamento</span>
+        <h2>Você não faz sozinho.</h2>
+        <p class="lead">No grupo fechado do WhatsApp você recebe a <b>dica do dia</b> toda manhã, lembretes da rotina noturna e fica perto de quem está no mesmo protocolo. É o que faz a maioria terminar os 7 dias — e continuar depois.</p>
+        <div style="margin-top:22px">
+          <a href="#" class="btn btn-wa" data-whatsapp>👥 Entrar no grupo do WhatsApp</a>
+          <div><span class="ph dark">Cole aqui o link do seu grupo no WhatsApp (ex: https://chat.whatsapp.com/XXXX) — troque no botão acima e no checkout do pacote “Grupo”.</span></div>
+        </div>
+      </div>
+      <div class="pain-card" style="background:linear-gradient(120deg,#12153f,#2a2e7a);border:0;color:#fff">
+        <div class="ic" style="background:rgba(37,211,102,.2)">💬</div>
+        <h3 style="color:#fff">A dica do dia sai daqui</h3>
+        <p style="color:#c3c6f0">Todo dia o conteúdo da “dica do dia” é preparado e enviado no grupo. Você só repassa pro seu público — mantém o grupo vivo sem precisar pensar no que postar.</p>
+        <span class="ph">As dicas diárias são pedidas aqui no chat sempre que você precisar — prontas pra colar no grupo.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MINI-CURSO ============ -->
+<section id="curso">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Dentro do Mini-curso</span>
+      <h2>Aulas curtas, áudios e uma rotina guiada.</h2>
+      <p class="lead dark-lead">Conteúdo direto ao ponto pra assistir no celular. Abaixo está a grade das aulas e um exemplo da rotina guiada escrita que acompanha o curso.</p>
+    </div>
+
+    <div class="lessons">
+      <div class="lesson">
+        <h4><span class="ln">1</span> Preparando o quarto pra dormir</h4>
+        <p>Luz, temperatura e telas: o ajuste de ambiente que muda a noite antes de você deitar.</p>
+        <div class="videoslot">
+          <span class="vtxt">🎬 Espaço reservado pro vídeo da aula.</span>
+          <a href="https://www.youtube.com/results?search_query=como+preparar+o+quarto+para+dormir+melhor" class="btn btn-ghost" style="padding:11px 18px;font-size:.9rem">Buscar no YouTube</a>
+        </div>
+        <span class="ph">Cole aqui o link do vídeo que você confirmar (ou grave o seu).</span>
+      </div>
+
+      <div class="lesson">
+        <h4><span class="ln">2</span> Áudio de relaxamento pra pegar no sono</h4>
+        <p>Um áudio guiado pra desacelerar a cabeça e o corpo na hora de deitar.</p>
+        <div class="videoslot">
+          <span class="vtxt">🎧 Espaço reservado pro áudio/vídeo de relaxamento.</span>
+          <a href="https://www.youtube.com/results?search_query=%C3%A1udio+de+relaxamento+para+dormir+guiado" class="btn btn-ghost" style="padding:11px 18px;font-size:.9rem">Buscar no YouTube</a>
+        </div>
+        <span class="ph">Cole aqui o link do áudio que você confirmar.</span>
+      </div>
+
+      <div class="lesson">
+        <h4><span class="ln">3</span> Meditação body scan pra dormir</h4>
+        <p>Relaxamento progressivo do corpo, dos pés à cabeça, pra soltar a tensão do dia.</p>
+        <div class="videoslot">
+          <span class="vtxt">🧘 Espaço reservado pro vídeo de meditação guiada.</span>
+          <a href="https://www.youtube.com/results?search_query=meditacao+guiada+body+scan+para+dormir+portugues" class="btn btn-ghost" style="padding:11px 18px;font-size:.9rem">Buscar no YouTube</a>
+        </div>
+        <span class="ph">Cole aqui o link do vídeo que você confirmar.</span>
+      </div>
+
+      <!-- Rotina guiada escrita (entregue completa) -->
+      <div class="lesson" style="border-color:rgba(94,234,212,.3)">
+        <h4><span class="ln" style="background:var(--mint)">★</span> Rotina noturna guiada (escrita)</h4>
+        <p>Enquanto você não grava/confirma os vídeos, esta rotina já entrega valor sozinha. É o passo a passo da última hora antes de dormir:</p>
+        <div class="routine">
+          <b>90 a 60 min antes de deitar</b>
+          <ol>
+            <li>Baixe a luz da casa: troque o teto por abajur/luz quente. Luz forte avisa o cérebro que ainda é dia.</li>
+            <li>Último gole de cafeína já passou há horas — nada de café, energético ou chá preto depois das 16h.</li>
+            <li>Deixe o quarto fresco (ideal ~19–21°C) e escuro. Separe o que precisar pra amanhã pra cabeça não ficar “resolvendo”.</li>
+          </ol>
+          <b style="display:block;margin-top:14px">30 a 15 min antes</b>
+          <ol>
+            <li>Telas no modo noturno e longe da cama — ou melhor, fora do quarto.</li>
+            <li>Despejo mental: anote num papel tudo que está na cabeça (tarefas, preocupações). Tira da mente, põe no papel.</li>
+            <li>Respiração 4–7–8: inspira em 4, segura em 7, solta em 8. Repita 4 vezes.</li>
+          </ol>
+          <b style="display:block;margin-top:14px">Na cama</b>
+          <ol>
+            <li>Relaxamento progressivo: solte a tensão dos pés, pernas, barriga, ombros, rosto — um de cada vez.</li>
+            <li>Se não dormir em ~20 min, levante, fique na luz baixa fazendo algo calmo e volte com sono. Cama é pra dormir, não pra rolar.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROVA ============ -->
+<section class="light" id="prova">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Quem já aplicou</span>
+      <h2>O que muda em poucos dias.</h2>
+    </div>
+    <div class="quotes">
+      <div class="quote"><span class="ex-badge">Exemplo</span><div class="stars-row">★★★★★</div><p>“Eu dormia 8 horas e acordava acabada, levava uma hora pra ‘ligar’. Na terceira noite ajustando a luz e cortando o café da tarde, já acordei sem aquele peso. No fim dos 7 dias virou rotina.”</p><div class="who">— Mariana R., São Paulo</div></div>
+      <div class="quote"><span class="ex-badge">Exemplo</span><div class="stars-row">★★★★★</div><p>“Passava um tempão rolando na cama pra pegar no sono. A respiração 4-7-8 e tirar o celular do quarto resolveram pra mim. Hoje apago rápido e não acordo mais no meio da noite.”</p><div class="who">— Diego A., Curitiba</div></div>
+      <div class="quote"><span class="ex-badge">Exemplo</span><div class="stars-row">★★★★★</div><p>“Acordava religiosamente umas 3 da manhã e não voltava a dormir direito. Depois de arrumar o quarto e manter o horário fixo, parei de despertar na madrugada. Melhor investimento que fiz esse mês.”</p><div class="who">— Tânia M., Recife</div></div>
+    </div>
+    <p style="text-align:center;margin-top:20px"><span class="ph dark">Estes são modelos de exemplo (por isso o selo “Exemplo”). Troque por depoimentos reais — print de WhatsApp, comentário, áudio transcrito — antes de vender. Prova social inventada engana o comprador e é proibida pela Kiwify/Cakto.</span></p>
+  </div>
+</section>
+
+<!-- ============ GARANTIA ============ -->
+<section id="garantia">
+  <div class="wrap">
+    <div class="guarantee">
+      <div class="seal"><span><small>GARANTIA</small><b>3</b><small>DIAS</small></span></div>
+      <div>
+        <h2 style="font-size:1.6rem">Risco zero pra testar.</h2>
+        <p class="dark-lead" style="margin-top:8px">Aplique o protocolo. Se em 3 dias você não sentir diferença, pede o reembolso e recebe de volta — sem complicação, direto pela Kiwify/Cakto.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="light-x" id="faq" style="background:#0c0e30">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Perguntas frequentes</span>
+      <h2>Ainda em dúvida?</h2>
+    </div>
+    <div class="faq">
+      <details class="qa"><summary>Como recebo o acesso depois de comprar?</summary><p>Assim que o pagamento é aprovado na Kiwify/Cakto, o acesso é liberado automaticamente pelo seu e-mail. O planner e o PDF ficam disponíveis na hora.</p></details>
+      <details class="qa"><summary>Preciso comprar tudo junto?</summary><p>Não. Você pode começar só pelo planner e adicionar o grupo e o mini-curso quando quiser. Ou levar o pacote completo com desconto.</p></details>
+      <details class="qa"><summary>Funciona pra insônia?</summary><p>O Sono Reset cuida dos hábitos que melhoram a qualidade do sono. Ele não substitui avaliação médica — veja o aviso abaixo.</p></details>
+      <details class="qa"><summary>Em quanto tempo vejo resultado?</summary><p>O protocolo é de 7 dias, com uma ação por noite. Muita gente sente diferença já nas primeiras noites ao ajustar luz, cafeína e rotina.</p></details>
+      <details class="qa"><summary>É no celular?</summary><p>Sim. Tudo funciona no celular: o planner, o PDF, o grupo no WhatsApp e os vídeos do mini-curso.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA FINAL ============ -->
+<section id="cta-final" style="background:
+  radial-gradient(700px 400px at 80% 0%, rgba(99,102,241,.5), transparent 60%),
+  linear-gradient(180deg,#0c0e30,#141746)">
+  <div class="wrap" style="text-align:center;max-width:720px">
+    <span class="eyebrow">Sua próxima noite pode ser diferente</span>
+    <h2 style="margin:14px 0">Comece o Sono Reset <span class="grad-text">hoje à noite</span>.</h2>
+    <p class="lead dark-lead" style="margin-left:auto;margin-right:auto">Escolha seu pacote, aplique a primeira ação ainda hoje e acorde amanhã sentindo a diferença.</p>
+    <div style="margin-top:26px"><a href="#oferta" class="btn btn-primary">Ver os pacotes →</a></div>
+    <div class="disclaimer" style="margin-top:40px;text-align:left">
+      <b>Um aviso honesto.</b> Este material é educativo e não substitui avaliação médica. Ronco alto com pausas na respiração, sono não reparador persistente, sonolência diurna grave ou insônia que dura semanas pedem um médico — pode ser apneia ou outra condição. O protocolo cuida dos hábitos; ele não diagnostica.
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="lg">Sono<span class="grad-text">Reset</span></div>
+    <p style="margin-top:10px">Protocolo de 7 dias para parar de acordar cansado.</p>
+    <p style="margin-top:14px;font-size:.78rem;opacity:.7">© 2026 · Produto digital. <span class="ph" style="margin:0 0 0 6px">Troque por: seus dados / CNPJ / termos / política de privacidade conforme a plataforma exigir.</span></p>
+  </div>
+</footer>
+
+<!-- sticky CTA -->
+<div class="sticky" id="sticky">
+  <div class="s-txt"><b>Sono Reset</b> — comece hoje à noite</div>
+  <a href="#oferta" class="btn btn-primary">Ver pacotes →</a>
+</div>
+
+<script>
+/* ---------- Planner data (7 dias) ---------- */
+const PLAN = [
+  {t:"Dia 1 — Luz certa, hora certa", s:"Resetar o relógio do corpo", tasks:[
+    "Tomar luz natural nos primeiros 30 min após acordar",
+    "Definir um horário fixo pra deitar e acordar",
+    "Baixar as luzes da casa depois das 21h"]},
+  {t:"Dia 2 — Corte de estimulantes", s:"Tirar o que rouba sono profundo", tasks:[
+    "Último café/energético até as 16h",
+    "Nada de álcool perto da hora de dormir",
+    "Substituir a cafeína da tarde por água ou chá sem cafeína"]},
+  {t:"Dia 3 — Quarto pra dormir", s:"Ambiente que favorece o sono", tasks:[
+    "Deixar o quarto escuro (cortina/máscara)",
+    "Ajustar a temperatura pra ~19–21°C",
+    "Tirar aparelhos com luz piscando do campo de visão"]},
+  {t:"Dia 4 — Desacelerar a cabeça", s:"Despejo mental antes de deitar", tasks:[
+    "Anotar no papel tudo que está na cabeça",
+    "Fazer respiração 4-7-8 (4 ciclos)",
+    "Telas fora da cama 30 min antes"]},
+  {t:"Dia 5 — Movimento e alimentação", s:"Gastar energia na hora certa", tasks:[
+    "Fazer alguma atividade física durante o dia",
+    "Jantar mais leve e cedo",
+    "Evitar refeição pesada 2h antes de dormir"]},
+  {t:"Dia 6 — Rotina de relaxamento", s:"Rampa de descida pro sono", tasks:[
+    "Criar um ritual fixo de 20 min antes de deitar",
+    "Relaxamento progressivo do corpo na cama",
+    "Se não dormir em 20 min, levantar e voltar com sono"]},
+  {t:"Dia 7 — Travar o hábito", s:"Fazer o protocolo se manter sozinho", tasks:[
+    "Repetir o que mais funcionou pra você",
+    "Manter o mesmo horário no fim de semana",
+    "Planejar como seguir a rotina na próxima semana"]}
+];
+
+const KEY="sonoreset_planner_v1";
+let state={};
+try{ state = JSON.parse(localStorage.getItem(KEY)||"{}"); }catch(e){ state={}; }
+
+const daysEl=document.getElementById('days');
+let totalTasks=0;
+PLAN.forEach((d,di)=>{
+  const det=document.createElement('details'); det.className='day'; if(di===0) det.open=true;
+  const tasksHtml=d.tasks.map((tx,ti)=>{
+    const id=`d${di}t${ti}`; const on=!!state[id];
+    totalTasks++;
+    return `<div class="task"><input type="checkbox" id="${id}" ${on?'checked':''}><label for="${id}"></label></div>`;
+  }).join('');
+  det.innerHTML=`<summary><span class="num">${di+1}</span><span><span class="dtitle"></span><br><span class="dsub"></span></span><span class="chev">▾</span></summary><div class="tasks">${tasksHtml}</div>`;
+  daysEl.appendChild(det);
+  // set text safely (avoid injection even though content is ours)
+  det.querySelector('.dtitle').textContent=d.t;
+  det.querySelector('.dsub').textContent=d.s;
+  d.tasks.forEach((tx,ti)=>{ det.querySelector(`label[for="d${di}t${ti}"]`).textContent=tx; });
+});
+
+const bar=document.getElementById('progBar');
+const txt=document.getElementById('progText');
+function refresh(){
+  const boxes=daysEl.querySelectorAll('input[type=checkbox]');
+  let done=0; boxes.forEach(b=>{ if(b.checked) done++; });
+  const pct= boxes.length? Math.round(done/boxes.length*100):0;
+  bar.style.width=pct+'%';
+  txt.textContent=`${done} de ${boxes.length} concluídos`;
+}
+daysEl.addEventListener('change',e=>{
+  if(e.target.matches('input[type=checkbox]')){
+    state[e.target.id]=e.target.checked;
+    try{ localStorage.setItem(KEY,JSON.stringify(state)); }catch(err){}
+    refresh();
+  }
+});
+document.getElementById('resetBtn').addEventListener('click',()=>{
+  state={}; try{ localStorage.removeItem(KEY); }catch(e){}
+  daysEl.querySelectorAll('input[type=checkbox]').forEach(b=>b.checked=false);
+  refresh();
+});
+refresh();
+
+/* ---------- sticky CTA on scroll ---------- */
+const sticky=document.getElementById('sticky');
+const hero=document.querySelector('.hero');
+const io=new IntersectionObserver(([en])=>{
+  sticky.classList.toggle('show', !en.isIntersecting);
+},{rootMargin:"-10px"});
+io.observe(hero);
+</script>
+</body>
+</html>
